@@ -12,6 +12,8 @@ import (
 	"github.com/quietpleasure/notification"
 )
 
+var _ notification.Notificator = (*Sender)(nil)
+
 type Config struct {
 	PrivatKey  string   `yaml:"privat_key"`
 	EmailFrom  string   `yaml:"email_from"`

@@ -13,6 +13,8 @@ import (
 	"github.com/quietpleasure/notification"
 )
 
+var _ notification.Notificator = (*Sender)(nil)
+
 const (
 	requestMessage = "sendMessage"
 	requestUpdates = "getUpdates"
